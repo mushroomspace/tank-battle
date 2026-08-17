@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>坦克大战</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <h1>坦克大战</h1>
+    <div class="hud">
+      <span>生命: <span id="lives">3</span></span>
+      <span>敌方剩余: <span id="enemyCount">0</span></span>
+      <span id="statusMsg"></span>
+    </div>
+    <canvas id="game" width="600" height="600"></canvas>
+    <p class="hint">方向键 / WASD 移动，空格键射击。按 R 重新开始。</p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
